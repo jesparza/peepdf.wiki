@@ -2,63 +2,63 @@
 <br />
 There are a lot of commands that can be used in the interactive console of peepdf and here there is an explanation of all of them:
 ### Showing information ###
-  * [bytes](#bytes.md)
-  * [changelog](#changelog.md)
-  * [errors](#errors.md)
-  * [hash](#hash.md)
-  * [info](#info.md)
-  * [metadata](#metadata.md)
-  * [object](#object.md)
-  * [offsets](#offsets.md)
-  * [rawobject](#rawobject.md)
-  * [rawstream](#rawstream.md)
-  * [references](#references.md)
-  * [save\_version](#save_version.md)
-  * [stream](#stream.md)
-  * [tree](#tree.md)
+  * [bytes](#bytes)
+  * [changelog](#changelog)
+  * [errors](#errors)
+  * [hash](#hash)
+  * [info](#info)
+  * [metadata](#metadata)
+  * [object](#object)
+  * [offsets](#offsets)
+  * [rawobject](#rawobject)
+  * [rawstream](#rawstream)
+  * [references](#references)
+  * [save\_version](#save_version)
+  * [stream](#stream)
+  * [tree](#tree)
 
 ### Creation/Modification ###
-  * [create](#create.md)
-  * [decode](#decode.md)
-  * [decrypt](#decrypt.md)
-  * [embed](#embed.md)
-  * [encode](#encode.md)
-  * [encode\_strings](#encode_strings.md)
-  * [encrypt](#encrypt.md)
-  * [filters](#filters.md)
-  * [malformed\_output](#malformed_output.md)
-  * [modify](#modify.md)
-  * [save](#save.md)
+  * [create](#create)
+  * [decode](#decode)
+  * [decrypt](#decrypt)
+  * [embed](#embed)
+  * [encode](#encode)
+  * [encode\_strings](#encode_strings)
+  * [encrypt](#encrypt)
+  * [filters](#filters)
+  * [malformed\_output](#malformed_output)
+  * [modify](#modify)
+  * [save](#save)
 
 ### Javascript analysis ###
-  * [js\_analyse](#js_analyse.md)
-  * [js\_beautify](#js_beautify.md)
-  * [js\_code](#js_code.md)
-  * [js\_eval](#js_eval.md)
-  * [js\_jjdecode](#js_jjdecode.md)
-  * [js\_join](#js_join.md)
-  * [js\_unescape](#js_unescape.md)
-  * [js\_vars](#js_vars.md)
+  * [js\_analyse](#js_analyse)
+  * [js\_beautify](#js_beautify)
+  * [js\_code](#js_code)
+  * [js\_eval](#js_eval)
+  * [js\_jjdecode](#js_jjdecode)
+  * [js\_join](#js_join)
+  * [js\_unescape](#js_unescape)
+  * [js\_vars](#js_vars)
 
 ### Shellcode analysis ###
-  * [sctest](#sctest.md)
+  * [sctest](#sctest)
 
 ### Misc ###
-  * [replace](#replace.md)
-  * [search](#search.md)
-  * [set](#set.md)
-  * [show](#show.md)
-  * [vtcheck](#vtcheck.md)
-  * [xor](#xor.md)
-  * [xor\_search](#xor_search.md)
+  * [replace](#replace)
+  * [search](#search)
+  * [set](#set)
+  * [show](#show)
+  * [vtcheck](#vtcheck)
+  * [xor](#xor)
+  * [xor\_search](#xor_search)
 
 ### Console ###
-  * [exit](#exit.md)
-  * [help](#help.md)
-  * [log](#log.md)
-  * [open](#open.md)
-  * [quit](#quit.md)
-  * [reset](#reset.md)
+  * [exit](#exit)
+  * [help](#help)
+  * [log](#log)
+  * [open](#open)
+  * [quit](#quit)
+  * [reset](#reset)
 <br />
 
 ### bytes ###
@@ -83,7 +83,7 @@ endobj
 /Kids [ 3 0 R ]
 /C
 ```
-[Index](##showing-information.md)
+[Index](#showing-information)
 <br />
 ### changelog ###
 ```
@@ -100,7 +100,7 @@ Changes in version 1:
 	Added objects: [48]
 	Modified objects: [27, 29, 31]
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### create ###
 ```
@@ -167,7 +167,7 @@ PPDF> decode raw 70 37 fl
 
 app.alert("Hello World!!",3);
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### decrypt ###
 ```
@@ -185,7 +185,7 @@ Embed the specified file in the actual PDF file. The default type is "applicatio
 Options:
 	-x: The file is executed when the actual PDF file is opened
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### encode ###
 ```
@@ -216,7 +216,7 @@ PPDF> encode raw 49 29 fl
 c9 c9 57 08 cf 2f ca 49 51 54 54 d2 31 d6 b4 06   |..W../.IQTT.1...|
 00 96 69 09 15                                    |..i..|
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### encode\_strings ###
 ```
@@ -254,7 +254,7 @@ PPDF> rawobject 4
 
 (\124\150\151\163\040\151\163\040\141\040\164\145\163\164\040\163\164\162\151\156\147\040\157\142\152\145\143\164\041\041)
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### encrypt ###
 ```
@@ -262,7 +262,7 @@ Usage: encrypt [password]
 
 Encrypt the file with the default or specified password
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### errors ###
 ```
@@ -276,7 +276,7 @@ PPDF> errors
 Bad object for /XObject key (1) 
 No entries in xref section (1) 
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### exit ###
 ```
@@ -284,7 +284,7 @@ Usage: exit
 
 Exits from the console
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### filters ###
 ```
@@ -343,7 +343,7 @@ stream
 789c4b2c28d04bcc492d2ad150f248cdc9c95708cf2fca49515454d231d6b4060096690915
 endstream
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### hash ###
 ```
@@ -375,7 +375,7 @@ Usage: help [command]
 
 Show the available commands or the usage of the specified command
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### info ###
 ```
@@ -430,7 +430,7 @@ Root Object: 1
 Info Object: No
 Encrypted: No
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### js\_analyse ###
 ```
@@ -503,7 +503,7 @@ b5 f3 ec 32 64 eb 64 ec 2a b1 b2 2d e7 ef 07 1b   |...2d.d.*..-....|
 URLs in shellcode:
 	http://bikpakoc.cn/nuc/exe.php
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### js\_beautify ###
 ```
@@ -595,7 +595,7 @@ if (bBeUHg == 1){NTLv7BP = 0x30303030;}
 ...
 ===================================================================
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### js\_eval ###
 ```
@@ -654,7 +654,7 @@ aux = "%u65"+"54"+"%u74"+"73"
 
 %u6554%u7473
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### js\_unescape ###
 ```
@@ -671,7 +671,7 @@ aux = "%u6554%u7473"
 
 54 65 73 74                                       |Test|
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### js\_vars ###
 ```
@@ -703,7 +703,7 @@ Usage: log log_file
 
 Starts logging in the specified file
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### malformed\_output ###
 ```
@@ -719,7 +719,7 @@ Enable malformed output when saving the file:
 	5: Removes the "xref" section.
 	6: Bad header: %PDF-1
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### metadata ###
 ```
@@ -741,7 +741,7 @@ Info Object in version 0:
 /Keywords 
 /Author  >>
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### modify ###
 ```
@@ -808,7 +808,7 @@ PPDF> object 4
 /Resources 1 0 R
 /Type /Pages >>
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### object ###
 ```
@@ -831,7 +831,7 @@ PPDF> object 1 0
 /Dests 6 0 R
 /ViewerPreferences << /PageDirection /L2R >> >>
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### offsets ###
 ```
@@ -895,7 +895,7 @@ PPDF> offsets
     7488
     7489 EOF
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### open ###
 ```
@@ -907,7 +907,7 @@ Options:
 	-f: Sets force parsing mode to ignore errors
 	-l: Sets loose parsing mode for problematic files
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### quit ###
 ```
@@ -915,7 +915,7 @@ Usage: quit
 
 Exits from the console
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### rawobject ###
 ```
@@ -963,7 +963,7 @@ PPDF> rawobject 4
 /Resources 1 0 R
 /Type /Pages >>
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### rawstream ###
 ```
@@ -999,7 +999,7 @@ PPDF> stream 1
 /S /JavaScript
 /JS 5 0 R >>
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### references ###
 ```
@@ -1030,7 +1030,7 @@ PPDF> object 3
 /Resources << >>
 /MediaBox [ 0 0 600 800 ] >>
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### replace ###
 ```
@@ -1084,7 +1084,7 @@ PPDF> show myvar
 
 Bye World
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### reset ###
 ```
@@ -1097,13 +1097,13 @@ Usage: reset var_name
 Resets the variable value to the default value if applicable
 ```
 It's specially useful when we change the standard ouput of the console to a file or variable to
-restore it to the normal output. See [set](#set.md) command.
+restore it to the normal output. See [set](#set) command.
 ```
 PPDF> reset output
 
 output = "stdout"
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### save ###
 ```
@@ -1122,7 +1122,7 @@ Usage: save_version num_version filename
 
 Saves the selected file version to disk
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### sctest ###
 ```
@@ -1199,7 +1199,7 @@ void ExitThread (
 ) =  0;
 
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### search ###
 ```
@@ -1219,7 +1219,7 @@ PPDF> search hex \x4a\x61\x76\x61
 
 [4]
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### set ###
 ```
@@ -1323,7 +1323,7 @@ a9 21 74 6c 93 15 44 b9 05 5a 63 e7 66 d4 a8 48   |.!tl..D..Zc.f..H|
 8a ab 6b 2f e5 eb 24 3c 6c f5 8a d8 ca 68 51 3c   |..k/..$<l....hQ<|
 9e cb 89 f3 3b fb 0f 6c d4 7d d7 0d 0a            |....;..l.}...|
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### show ###
 ```
@@ -1345,7 +1345,7 @@ PPDF> show myHelloVar
 
 Hello World!!
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### stream ###
 ```
@@ -1381,7 +1381,7 @@ PPDF> stream 1
 /S /JavaScript
 /JS 5 0 R >>
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
 ### tree ###
 ```
@@ -1410,7 +1410,7 @@ PPDF> tree
 	dictionary (6)
 /Info (14)
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 ### vtcheck ###
 ```
 Usage: vtcheck
@@ -1515,7 +1515,7 @@ PPDF> xor raw 100 50 0x16
 
 &6yt|**9Zsxqb~6%'$69Pzbsd69PzwbsRsuyrs6((ebdsw{
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 ### xor\_search ###
 ```
 Usage: xor_search [-i] stream|rawstream $object_id [$version] $string_to_search
@@ -1559,5 +1559,5 @@ PPDF> xor file xored_test 0x63
 Hi, this is a test file!
 
 ```
-[Index](#Console_commands.md)
+[Index](#showing-information)
 <br />
