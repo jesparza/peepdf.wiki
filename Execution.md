@@ -22,27 +22,27 @@ Options:
   -x, --xml             Shows the document information in XML format.
 
 ```
-<br />
+
 There are four possible ways of execution:
 
-  * [Basic execution](#Basic_execution.md)
-  * [Interactive console](#Interactive_console.md)
-  * [Batch mode](#Batch_mode.md)
-  * [XML Output](#XML_Output.md)
-<br />
+  * [Basic execution](#basic-execution)
+  * [Interactive console](#interactive-console)
+  * [Batch mode](#batch-mode)
+  * [XML Output](#xml-output)
+
 All of them accept two parameters to ignore errors and continue with the analysis and deal with malformed objects:
 
   * _-f_: ignores errors and continues with the analysis of the document. It's useful to analyse malicious documents.
   * _-l_: does not search for the _endobj_ tag during the parsing process, so it can be useful when the analysed document is malformed.
-<br />
+
 Also, there are three more parameters:
 
   * _-g_: avoids colorized output.
   * _-c_: checks the hash of the PDF file on VirusTotal.
   * _-m_: avoids performing any automatic Javascript analysis. This can be helpful when the analysis does not end due to a endless loop in the Javascript code.
-<br />
+
 Before executing peepdf it is recommended to try to update it, just in case there are new changes in the project. See the next section to know how to do it.
-<br />
+
 
 ### Updating peepdf ###
 In order to update the tool you can just use the _-u_ parameter:
@@ -137,7 +137,7 @@ PPDF>
 
 ```
 <br />
-When we see the _PPDF>_ prompt we can launch the different commands (commands documentation [here](Commands.md)):
+When we see the _PPDF>_ prompt we can launch the different commands (commands documentation [here](Commands)):
 ```
 PPDF> help
 
@@ -234,7 +234,7 @@ $ ./peepdf.py -s command_file.txt sample.pdf
 ```
 <br />
 ### XML Output ###
-Additionaly, it's possible to obtain the same information provided in the [basic execution](#Basic_execution.md) in XML format thanks to the -x option (combined with -fl if needed). The associated DTD can be found [here (peepdf.dtd)](http://peepdf.googlecode.com/svn/trunk/peepdf.dtd).
+Additionaly, it's possible to obtain the same information provided in the [basic execution](#Basic_execution) in XML format thanks to the -x option (combined with -fl if needed). The associated DTD can be found [here (peepdf.dtd)](http://peepdf.googlecode.com/svn/trunk/peepdf.dtd).
 
 ```
 $ ./peepdf.py -flx 517fe6ba9417e6c8b4d0a0b3b9c4c9a9
