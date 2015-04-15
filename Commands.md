@@ -16,6 +16,7 @@ There are a lot of commands that can be used in the interactive console of peepd
   * [save\_version](#save_version.md)
   * [stream](#stream.md)
   * [tree](#tree.md)
+
 ### Creation/Modification ###
   * [create](#create.md)
   * [decode](#decode.md)
@@ -28,6 +29,7 @@ There are a lot of commands that can be used in the interactive console of peepd
   * [malformed\_output](#malformed_output.md)
   * [modify](#modify.md)
   * [save](#save.md)
+
 ### Javascript analysis ###
   * [js\_analyse](#js_analyse.md)
   * [js\_beautify](#js_beautify.md)
@@ -37,8 +39,10 @@ There are a lot of commands that can be used in the interactive console of peepd
   * [js\_join](#js_join.md)
   * [js\_unescape](#js_unescape.md)
   * [js\_vars](#js_vars.md)
+
 ### Shellcode analysis ###
   * [sctest](#sctest.md)
+
 ### Misc ###
   * [replace](#replace.md)
   * [search](#search.md)
@@ -47,6 +51,7 @@ There are a lot of commands that can be used in the interactive console of peepd
   * [vtcheck](#vtcheck.md)
   * [xor](#xor.md)
   * [xor\_search](#xor_search.md)
+
 ### Console ###
   * [exit](#exit.md)
   * [help](#help.md)
@@ -55,6 +60,7 @@ There are a lot of commands that can be used in the interactive console of peepd
   * [quit](#quit.md)
   * [reset](#reset.md)
 <br />
+
 ### bytes ###
 ```
 Usage: bytes offset num_bytes [file]
@@ -77,7 +83,7 @@ endobj
 /Kids [ 3 0 R ]
 /C
 ```
-[Index](#Console_commands.md)
+[Index](##showing-information.md)
 <br />
 ### changelog ###
 ```
