@@ -7,6 +7,8 @@ The packages and libraries needed to have a full installation of peepdf are the 
   * _lxml_ (external in Windows): creation of XML otuput. Only needed with -x.
   * _PyV8_ (external): execution of Javascript code.
   * _pylibemu_ (external): Libemu Python wrapper to emulate the shellcode execution.
+  * _Pillow_ (external): Python Imaging Library (Fork) used to decode/decrompress images.
+
 <br>
 <h3>PyV8</h3></li></ul>
 
@@ -43,3 +45,15 @@ Another useful link related to the installation of <i>pylibemu</i>:<br>
 Just follow the instructions on the official page, very easy!<br>
 <br>
 <a href='http://lxml.de/installation.html'>http://lxml.de/installation.html</a>
+<br>
+<br>
+
+
+<h3>Pillow (Python Imaging Library Fork)</h3>
+
+Just follow the instructions on the official page, very easy!<br>
+<br>
+<a href='https://pillow.readthedocs.org/en/latest/installation.html'>https://pillow.readthedocs.org/en/latest/installation.html</a>
+<br>
+In Ubuntu 14.04 just execute:
+`$ sudo apt-get install python-pil`
