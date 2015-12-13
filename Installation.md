@@ -55,5 +55,6 @@ Just follow the instructions on the official page, very easy!<br>
 <br>
 <a href='https://pillow.readthedocs.org/en/latest/installation.html'>https://pillow.readthedocs.org/en/latest/installation.html</a>
 <br>
+<br>
 In Ubuntu 14.04 just execute:
 `$ sudo apt-get install python-pil`
